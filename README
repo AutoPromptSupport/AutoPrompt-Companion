@@ -1,0 +1,34 @@
+```markdown
+# v1.0.0 — AutoPrompt Companion
+
+AutoPrompt Companion is a Computer Vision-powered Windows automation tool that controls your PC like a human — with realistic typing, adaptive mouse movements, and editable type/correction behaviors in Settings. Ideal for repetitive tasks, automation workflows, or gaming. Installs in one click — no technical setup required.
+
+This is the v1.0.0 major release: the first stable, production-ready launch of the Companion app and the official complement to the AutoPrompt device.
+
+Highlights
+- Human-like input: realistic typing, corrections, adaptive mouse movement to mimic a human operator.
+- Easy setup: one-click Windows installer — no developer tools or environment required.
+- Customizable behavior: typing speed, correction frequency, and movement parameters adjustable via Settings.
+- Robust automation: designed for repetitive tasks and gaming, with safeguards to prevent errant actions.
+- Companion device support: works with the AutoPrompt hardware device. Learn more: https://www.autoprompt.com.au/
+
+What’s new in v1.0.0 (Major release)
+- First stable production release — API and core behavior considered stable.
+- Key UX improvements: guided installer, settings UI, and clearer permission flows.
+- Performance and stability fixes across input subsystems.
+- Breaking changes: None (this is the initial stable major release).
+
+Installation
+- Download and run the one-click Windows installer (installer included as a release asset).
+- Installer includes all runtime dependencies.
+
+Notes for integrators
+- CLI and automation endpoints (if included) are documented in the repo README.
+- For portable builds or alternate installers, consult the repo or open an issue.
+
+Support / Issues
+- Report bugs or feature requests via GitHub Issues: https://github.com/AutoPromptSupport/AutoPrompt-Companion/issues
+
+Companion device
+- Official device: https://www.autoprompt.com.au/
+```
